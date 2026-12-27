@@ -7,9 +7,10 @@ Here are some ideas to get you started:
 -->
 
 - 🔭 I’m currently Designed and Developed Realtime ad Platform - Nanoadz.
+- 🔭 I’m working in Distributed frameworks like - Akka, cats-actors etc.
 - 🔭 I worked as a Staff Engineer in Big Data and Analytics in Altimetrik.
 - 🔭 Working on Big Data and Data Science Projects
-- 🌱 And learning Frontend (React | Typescript | Node)
+- 🌱 And working on Frontend (React | Typescript | Node)
 - 🔭 Tremendous experience on analysis of various data including georelated (satilite images with different layers) data
 - 🔭 Design and develope stable data Pipelines
 - 🔭 Expertised on handling different data like Real Estate, E-Commerce, Digital Marketing and Automobile
