@@ -6,7 +6,8 @@
 Here are some ideas to get you started:
 -->
 
-- 🔭 I’m currently working as a Staff Engineer in Big Data and Analytics.
+- 🔭 I’m currently Designed and Developed Realtime ad Platform - Nanoadz.
+- 🔭 I worked as a Staff Engineer in Big Data and Analytics in Altimetrik.
 - 🔭 Working on Big Data and Data Science Projects
 - 🌱 And learning Frontend (React | Typescript | Node)
 - 🔭 Tremendous experience on analysis of various data including georelated (satilite images with different layers) data
@@ -20,6 +21,8 @@ Here are some ideas to get you started:
 
  👨🏽‍💻 Tech Stack
  
+ * Cats-Actors, Cats, cats-effect
+ * Akka Framework
  * Spark
  * Hadoop
  * Druid
